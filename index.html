@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Клиент для DRF API">
+    <title>DRF API Клиент</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DRF API Клиент</h1>
+            <p class="subtitle">Просмотр данных с сервера</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="auth-section">
+            <h2>Аутентификация</h2>
+            <div class="auth-form">
+                <label for="api-token">API Token:</label>
+                <input type="text" id="api-token" placeholder="Введите токен из Django админки (Tokens)">
+                <button id="save-token-btn" class="btn">Сохранить токен</button>
+            </div>
+            <p class="help-text">Токен можно получить в Django админке: <code>/admin/authtoken/token/</code> (если требуется)</p>
+        </section>
+
+        <section class="api-section">
+            <h2>Доступные endpoints</h2>
+            <div id="endpoints-list" class="endpoints-list">
+                <button class="endpoint-btn" data-endpoint="/">
+                    <span class="method get">GET</span>
+                    <span class="path">/ - Корневой API</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="data-section">
+            <h2>Данные</h2>
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Загрузка данных...</p>
+            </div>
+            <div id="error-message" class="error-message hidden"></div>
+            <div id="data-display" class="data-display">
+                <p class="placeholder">Выберите endpoint для загрузки данных</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Подключено к: <span id="api-url">http://192.168.1.103:8000/api</span></p>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
