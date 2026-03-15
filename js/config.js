@@ -2,7 +2,7 @@
 
 const CONFIG = {
     // Базовый URL API
-    apiBaseUrl: 'http://192.168.1.103:8000/api',
+    apiBaseUrl: 'http://128.71.133.210:8000/api',
     
     // Таймаут запроса в миллисекундах
     timeout: 30000,
