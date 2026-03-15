@@ -2,7 +2,7 @@
 
 const CONFIG = {
     // Базовый URL API
-    apiBaseUrl: 'https://noncontinuous-zackary-unfated.ngrok-free.dev/api/',
+    apiBaseUrl: 'http://192.168.1.103:8000/api',
     
     // Таймаут запроса в миллисекундах
     timeout: 30000,
